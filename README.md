@@ -30,7 +30,7 @@ I'm a Computer Science graduate passionate about Artificial Intelligence, Machin
 - Samsung Innovation Campus – AI Program
 
 ### 📫 Connect With Me
-- LinkedIn: [My LinkedIn Profile]([ADD_YOUR_LINKEDIN_URL](https://www.linkedin.com/in/teaf-althobaiti-62276324a/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BTVg5%2F6eXQk%2BTOIxbet3TiA%3D%3D))
+- LinkedIn: [Teaf Althobaiti](https://www.linkedin.com/in/teaf-althobaiti-62276324a/)
 - GitHub: [@Teaf1](https://github.com/Teaf1)
 
 ---
